@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Krijt — oefenen voor school",
+      "hasCanvas": false,
+      "bodyTextLen": 773,
+      "bodyTextHash": "954d73a4c64f0233cd41cd76b8da1c3f0ea171fde8ac3df6f536dedd8db60156",
+      "bodyTextPrefix": "Krijt oefenen voor school Basisschool Middelbare school Groep 5 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Krijt — oefenen voor school",
+      "hasCanvas": false,
+      "bodyTextLen": 773,
+      "bodyTextHash": "954d73a4c64f0233cd41cd76b8da1c3f0ea171fde8ac3df6f536dedd8db60156",
+      "bodyTextPrefix": "Krijt oefenen voor school Basisschool Middelbare school Groep 5 ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
